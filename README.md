@@ -6,10 +6,10 @@ Part of The 151 Universe family of apps.
 
 ## Download
 
-Version 0.11.19, from the [latest release](https://github.com/FrankTheRagnetto/151-Storage/releases/latest):
+Version 0.11.19, from the [latest release](https://github.com/the151universe/151-Storage/releases/latest):
 
-- **Android**: [151-storage-0.11.19.apk](https://github.com/FrankTheRagnetto/151-Storage/releases/latest/download/151-storage-0.11.19.apk)
-- **Linux (x64)**: [151-storage-0.11.19-linux-x64.tar.gz](https://github.com/FrankTheRagnetto/151-Storage/releases/latest/download/151-storage-0.11.19-linux-x64.tar.gz) – unpack it and run `./151-storage` (Java is included). For the cloud tab it uses `rclone`; `mpv` plays videos.
+- **Android**: [151-storage-0.11.19.apk](https://github.com/the151universe/151-Storage/releases/latest/download/151-storage-0.11.19.apk)
+- **Linux (x64)**: [151-storage-0.11.19-linux-x64.tar.gz](https://github.com/the151universe/151-Storage/releases/latest/download/151-storage-0.11.19-linux-x64.tar.gz) – unpack it and run `./151-storage` (Java is included). For the cloud tab it uses `rclone`; `mpv` plays videos.
 
 **Android** – download the APK on the phone, open it and allow your browser to install apps when Android asks. If you already have a copy of this app that you built yourself, uninstall it first: Android does not update an app signed with a different key. Release APKs are signed with the certificate SHA-256 `BA:F6:6C:75:55:C0:EE:8A:72:ED:FF:86:93:2B:78:A5:97:37:A5:8E:F8:B0:FE:D2:27:D2:D9:D6:8C:64:8F:B1` (`apksigner verify --print-certs <file>.apk`).
 
